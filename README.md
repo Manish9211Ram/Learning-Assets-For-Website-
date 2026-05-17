@@ -9,10 +9,24 @@ These projects are designed to help users learn about specific topics through a 
 ## Included Assets
 
 1. **3D Printable Bioreactor for Deep Space Food Production**
+   - **Description**: An interactive 3D model demonstrating how bioreactors can be 3D printed and used to sustainably produce food in deep-space environments.
+   - **Tags**: `Space Technology`, `Bioreactor`, `3D Printing`, `Sustainability`
+
 2. **Automatic Vision Check Machine**
+   - **Description**: A simulation of an advanced automatic vision-checking machine, helping users understand optical mechanics and vision testing processes.
+   - **Tags**: `Optics`, `Medical Equipment`, `Vision Test`, `Automation`
+
 3. **Bio-inspired Gannet**
+   - **Description**: A biomimetic 3D study of a Gannet bird, exploring its aerodynamic and hydrodynamic properties inspired by nature.
+   - **Tags**: `Biomimicry`, `Aerodynamics`, `Nature-inspired`, `Robotics`
+
 4. **Clutch Housing Cover**
-5. **somo robot with robot arm**
+   - **Description**: A mechanical engineering asset that allows users to interact with and observe the internal and external structure of an automotive clutch housing cover.
+   - **Tags**: `Mechanical Engineering`, `Automotive`, `Clutch Mechanics`, `CAD`
+
+5. **Somo Robot with Robot Arm**
+   - **Description**: An interactive demonstration of a Somo robot equipped with a robotic arm, focusing on robotics, kinematics, and automation principles.
+   - **Tags**: `Robotics`, `Kinematics`, `Automation`, `Robot Arm`
 
 ## Project Website
 
